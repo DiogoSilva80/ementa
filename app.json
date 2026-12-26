@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Ementa",
+    "slug": "ementa",
+    "version": "1.0.0",
+    "scheme": "ementa",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1F3FB5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.diogosilva.ementa",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.diogosilva.ementa",
+      "adaptiveIcon": {
+        "backgroundColor": "#1F3FB5",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-share-intent",
+        {
+          "iosActivationRules": {
+            "NSExtensionActivationSupportsText": true,
+            "NSExtensionActivationSupportsWebURLWithMaxCount": 1,
+            "NSExtensionActivationSupportsWebPageWithMaxCount": 1,
+            "NSExtensionActivationSupportsMovieWithMaxCount": 1
+          },
+          "androidIntentFilters": [
+            "text/*",
+            "video/*"
+          ]
+        }
+      ],
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "color": "#1F3FB5"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "A Ementa usa as fotos e os vídeos que escolheres para as tuas receitas.",
+          "cameraPermission": "A Ementa usa a câmara para fotografares os teus pratos.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-video"
+    ]
+  }
+}
