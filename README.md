@@ -4,9 +4,9 @@ A meal-planning app for iPhone, iPad and Android. It turns the recipes you save 
 
 The app's interface is in European Portuguese.
 
-![Weekly menu on a tablet, with dishes, budget and calories for each day](docs/tablet.png)
+![Weekly menu on a tablet, with dishes, budget and calories for each day](tablet.png)
 
-![Recipe collection, recipe details and shopping list on a phone](docs/phone.png)
+![Recipe collection, recipe details and shopping list on a phone](phone.png)
 
 *Screenshots from the browser version, at tablet and phone sizes, with sample data.*
 
