@@ -1,5 +1,9 @@
 # Ementa
 
+![CI](https://github.com/DiogoSilva80/ementa/actions/workflows/ci.yml/badge.svg)
+
+**[Try it in the browser](https://diogosilva80.github.io/ementa/)** (in Portuguese, with sample data)
+
 A meal-planning app for iPhone, iPad and Android. It turns the recipes you save into a weekly menu and a shopping list. One codebase, built with Expo (React Native) and TypeScript.
 
 The app's interface is in European Portuguese.
